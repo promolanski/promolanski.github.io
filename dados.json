@@ -1,23 +1,4 @@
 {
- "ofertas": [
-  {
-   "titulo": "Mor Life - Barraca Luna 4 Pessoas",
-   "preco": 99.9,
-   "de": null,
-   "pct": null,
-   "pix": false,
-   "cupom": null,
-   "loja": "Aamzon",
-   "imagem": null,
-   "link": "https://www.amazon.com.br/dp/B078MPP5GQ?tag=promolanski-20",
-   "prime": false,
-   "id": "mor-life-barraca-luna-4-pessoas-b1a3",
-   "nota": 167.2,
-   "vitrine": true,
-   "relampago": false,
-   "quando": "2026-11-30T16:20:20",
-   "visto": "2026-11-30T16:20:20"
-  }
- ],
+ "ofertas": [],
  "lista": []
 }
