@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Tênis Nike Air Jordan 1 Low Feminino",
+   "preco": 579.98,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "PRESENTES20",
+    "final": null
+   },
+   "loja": "Nike",
+   "imagem": "https://media.pelando.com.br/gmp3_LRzTQsO2I9crYgKHWOdGd4=/0x300/filters:format(webp)/d/scp-qvalfk-1796326970670.jpg",
+   "link": "https://www.nike.com.br/tenis-air-jordan-1-low-feminino-118466.html?cor=O1",
+   "prime": false,
+   "id": "tenis-nike-air-jordan-1-low-feminino-71fa",
+   "nota": 207.2,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-03T16:45:52",
+   "visto": "2026-12-03T16:45:52"
+  },
+  {
    "titulo": "Camisa Flamengo III Adidas Masculina Vermelho",
    "preco": 179,
    "de": null,
