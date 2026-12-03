@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Camisa Real Madrid Home Adidas Masculina Branco",
+   "preco": 167,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "PELANDO",
+    "final": null
+   },
+   "loja": "Netshoes",
+   "imagem": "https://media.pelando.com.br/df57Z70quWqL0Yz7MLK8NgcdY7E=/0x300/filters:format(webp)/d/scp-m5l63-1796330404016.jpg",
+   "link": "https://www.netshoes.com.br/p/camisa-real-madrid-home-2526-sn-torcedor-adidas-masculina-branco-FBA-7853-014",
+   "prime": false,
+   "id": "camisa-real-madrid-home-adidas-masculina-branco-8530",
+   "nota": 164.3,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-03T17:47:04",
+   "visto": "2026-12-03T17:47:04"
+  },
+  {
    "titulo": "Tênis Nike Air Jordan 1 Low Feminino",
    "preco": 579.98,
    "de": null,
