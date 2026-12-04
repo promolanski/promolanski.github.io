@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Cálça Mom Hering Used Feminina Azul",
+   "preco": 94,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "PELANDO",
+    "final": null
+   },
+   "loja": "Netshoes",
+   "imagem": "https://media.pelando.com.br/dlDATTxXedOkJfzBtZFgD0O0Z48=/0x300/filters:format(webp)/d/scp-ov36ci-1796409982033.jpg",
+   "link": "https://www.netshoes.com.br/p/calca-mom-hering-used-feminina-azul-9NC-75EJ-008",
+   "prime": false,
+   "id": "calca-mom-hering-used-feminina-azul-f04c",
+   "nota": 158.2,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-04T15:47:55",
+   "visto": "2026-12-04T15:47:55"
+  },
+  {
    "titulo": "Camisa Real Madrid Home Adidas Masculina Branco",
    "preco": 167,
    "de": null,
