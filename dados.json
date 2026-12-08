@@ -1,4 +1,26 @@
 {
- "ofertas": [],
+ "ofertas": [
+  {
+   "titulo": "Tênis Nike Air Force 1 '07 Feminino",
+   "preco": 531.99,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "CASUAL30",
+    "final": null
+   },
+   "loja": "Nike",
+   "imagem": "https://media.pelando.com.br/v1ZuxLttZP_Z4QA_QuR46STKlEY=/0x300/filters:format(webp)/d/imagem2026-12-08092549429-1796732750060.png",
+   "link": "https://www.nike.com.br/tenis-wmns-air-force-1-07-rec-013565.html?cor=5C",
+   "prime": false,
+   "id": "tenis-nike-air-force-1-07-feminino-4ca2",
+   "nota": 210.8,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-08T09:27:20",
+   "visto": "2026-12-08T09:27:20"
+  }
+ ],
  "lista": []
 }
