@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Camisa Puma Team Rise Masculina Branco Preto",
+   "preco": 28,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "PELANDO",
+    "final": null
+   },
+   "loja": "Netshoes",
+   "imagem": "https://media.pelando.com.br/dFJfIyrx_d6dyESs1iA9rafxUB4=/0x300/filters:format(webp)/d/captura-de-tela-2026-12-08-ais-141943-1796750391515.png",
+   "link": "https://www.netshoes.com.br/p/camisa-puma-team-rise-masculina-branco+preto-2I3-2723-028-03",
+   "prime": false,
+   "id": "camisa-puma-team-rise-masculina-branco-preto-6b77",
+   "nota": 203.6,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-08T14:21:56",
+   "visto": "2026-12-08T14:21:56"
+  },
+  {
    "titulo": "Tênis Nike Air Force 1 '07 Feminino",
    "preco": 531.99,
    "de": null,
