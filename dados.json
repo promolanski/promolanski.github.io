@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Caixa De Som Bluetooth JBL Go Essential 2",
+   "preco": 147.92,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "25JBL",
+    "final": null
+   },
+   "loja": "Netshoes",
+   "imagem": "https://media.pelando.com.br/x4RmWxBnrivLjRrUAqhyXmioo78=/0x300/filters:format(webp)/d/scp-16hkk-1796954463507.jpg",
+   "link": "https://www.netshoes.com.br/p/caixa-de-som-bluetooth-jbl-go-essential-2-GKP-007F-N01",
+   "prime": false,
+   "id": "caixa-de-som-bluetooth-jbl-go-essential-2-b6f3",
+   "nota": 190.5,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-10T23:03:36",
+   "visto": "2026-12-10T23:03:36"
+  },
+  {
    "titulo": "Tênis Feminino Puma Carina 30 SD",
    "preco": 189.99,
    "de": null,
