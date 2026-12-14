@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Camisa Polo Hering Masculina",
+   "preco": 51,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "PELANDO",
+    "final": null
+   },
+   "loja": "Netshoes",
+   "imagem": "https://media.pelando.com.br/hphEjZlC9864gH7Zsf8Bo97suDg=/0x300/filters:format(webp)/d/scp-nhnuk-1797276353125.jpg",
+   "link": "https://www.netshoes.com.br/p/camisa-polo-hering-masculina-ARI-0763-006",
+   "prime": false,
+   "id": "camisa-polo-hering-masculina-ac56",
+   "nota": 160.3,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-14T16:27:54",
+   "visto": "2026-12-14T16:27:54"
+  },
+  {
    "titulo": "Tênis Nike Giannis Immortality 5 Masculino",
    "preco": 299,
    "de": null,
