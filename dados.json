@@ -1,4 +1,26 @@
 {
- "ofertas": [],
+ "ofertas": [
+  {
+   "titulo": "Tênis Nike Giannis Immortality 5 Masculino",
+   "preco": 299,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "GANHE100",
+    "final": null
+   },
+   "loja": "Nike",
+   "imagem": "https://media.pelando.com.br/ng-kc0jzBkUlt0YtjJtXj3SJZC4=/0x300/filters:format(webp)/d/crawler-image-4d4c1bdd-f26f-4f8b-9c69-85109d5a44e3-1797273205773-1797273206665.jpg",
+   "link": "https://www.nike.com.br/tenis-nike-giannis-immortality-5-masculino-109554.html?cor=IH",
+   "prime": false,
+   "id": "tenis-nike-giannis-immortality-5-masculino-3f1f",
+   "nota": 201.9,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-14T15:34:53",
+   "visto": "2026-12-14T15:34:53"
+  }
+ ],
  "lista": []
 }
