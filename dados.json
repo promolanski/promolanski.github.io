@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Camiseta New Balance Sport Left Chest Masculina Azul",
+   "preco": 34,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "15TREINO",
+    "final": null
+   },
+   "loja": "Netshoes",
+   "imagem": "https://media.pelando.com.br/RvMM8ZVprSK7xFbCpl3gcuk-Gkc=/0x300/filters:format(webp)/d/scp-zojf6-1797356432191.jpg",
+   "link": "https://www.netshoes.com.br/p/camiseta-new-balance-sport-left-chest-masculina-azul-39V-25Z3-342",
+   "prime": false,
+   "id": "camiseta-new-balance-sport-left-chest-masculina-azul-3c86",
+   "nota": 177.5,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-15T14:42:14",
+   "visto": "2026-12-15T14:42:14"
+  },
+  {
    "titulo": "Camisa Polo Hering Masculina",
    "preco": 51,
    "de": null,
