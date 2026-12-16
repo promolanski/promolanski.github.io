@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Bola de Volêi Adams Soft Touch",
+   "preco": 22.49,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "TOMA10",
+    "final": null
+   },
+   "loja": "Centauro",
+   "imagem": "https://media.pelando.com.br/q_W62K8064f78WWpAOGXJxkM7fk=/0x300/filters:format(webp)/d/scp-j58dz-1797428603487.jpg",
+   "link": "https://www.centauro.com.br/bola-de-volei-adams-soft-touch-985095.html?cor=D1",
+   "prime": false,
+   "id": "bola-de-volei-adams-soft-touch-d61d",
+   "nota": 176.9,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-16T10:44:53",
+   "visto": "2026-12-16T10:44:53"
+  },
+  {
    "titulo": "Camisa do Corinthians Dry Escudo TPU Masculina",
    "preco": 67,
    "de": null,
