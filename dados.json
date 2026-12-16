@@ -1,6 +1,27 @@
 {
  "ofertas": [
   {
+   "titulo": "Camisa do Corinthians Dry Escudo TPU Masculina",
+   "preco": 67,
+   "de": null,
+   "pct": null,
+   "pix": false,
+   "cupom": {
+    "codigo": "mais15",
+    "final": null
+   },
+   "loja": "Centauro",
+   "imagem": "https://media.pelando.com.br/geSjxtXenUQGJJdBqbehfipc1Fw=/0x300/filters:format(webp)/d/scp-y9c3q-1797428308531.jpg",
+   "link": "https://www.centauro.com.br/camisa-do-corinthians-dry-escudo-tpu-masculina-99788E.html?cor=02",
+   "prime": false,
+   "id": "camisa-do-corinthians-dry-escudo-tpu-masculina-4ef3",
+   "nota": 158.4,
+   "vitrine": true,
+   "relampago": false,
+   "quando": "2026-12-16T10:39:46",
+   "visto": "2026-12-16T10:39:46"
+  },
+  {
    "titulo": "Camiseta New Balance Sport Left Chest Masculina Azul",
    "preco": 34,
    "de": null,
